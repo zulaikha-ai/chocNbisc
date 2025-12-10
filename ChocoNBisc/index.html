@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Choco N' Bisc</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Quicksand:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        /* --- 1. GENERAL STYLES --- */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Quicksand', sans-serif;
+            background-color: #FDF5E6; /* Cream Background */
+            color: #4B3621; /* Dark Brown Text */
+        }
+
+        /* --- 2. HEADER (Navigation) --- */
+        header {
+            background-color: #FDF5E6;
+            padding: 20px 40px;
+            border-bottom: 3px solid #8B0000; /* Red Line like reference */
+        }
+
+        .header-container {
+            display: flex; /* Makes items sit in a row */
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .brand-name {
+            font-family: 'Fredoka One', cursive;
+            font-size: 1.8rem;
+            color: #3E2723;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #4B3621;
+            font-weight: bold;
+            margin: 0 15px;
+            font-size: 1rem;
+        }
+
+        .nav-links a:hover { color: #8B0000; }
+
+        .header-icons { display: flex; gap: 15px; align-items: center; }
+        .header-icons i { font-size: 1.1rem; cursor: pointer; }
+
+        /* --- 3. HOME SECTION (Hero) --- */
+        .hero-section {
+            text-align: center; /* Centers everything */
+            padding: 60px 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* FIX: This forces the logo to be small */
+        .hero-logo img {
+            width: 250px; 
+            height: auto;
+            border-radius: 50%; /* Makes it circular if you want */
+            margin-bottom: 20px;
+        }
+
+        .hero-text h1 {
+            font-family: 'Fredoka One', cursive;
+            font-size: 2.5rem;
+            color: #3E2723;
+            margin-bottom: 10px;
+        }
+
+        .hero-text p { font-size: 1.1rem; line-height: 1.6; }
+
+        /* --- 4. ABOUT US SECTION --- */
+        .about-section {
+            background-color: white; /* distinct card look */
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            display: flex; /* Side by side layout */
+            gap: 40px;
+            align-items: center;
+        }
+
+        .about-text { flex: 1; }
+        
+        .about-text h2 {
+            font-family: 'Fredoka One', cursive;
+            color: #8B0000;
+            margin-bottom: 15px;
+        }
+
+        .about-visuals {
+            flex: 1;
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+        }
+
+        /* Images in About Us */
+        .product-card img {
+            width: 140px;
+            height: 140px;
+            object-fit: cover;
+            border-radius: 10px;
+            border: 2px solid #FDF5E6;
+        }
+
+        .product-card p {
+            text-align: center;
+            font-weight: bold;
+            margin-top: 5px;
+            color: #8B0000;
+        }
+
+        /* --- 5. FOOTER & CHAT --- */
+        .chat-btn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #3E2723;
+            color: white;
+            padding: 15px;
+            border-radius: 10px;
+            font-size: 1.5rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <div class="brand-name">Choco N' Bisc</div>
+            
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About Us</a>
+                <a href="#shop">Shop</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <div class="header-icons">
+                <i class="fas fa-search"></i>
+                <span>Search</span>
+                <i class="fas fa-shopping-bag"></i>
+            </div>
+        </div>
+    </header>
+
+    <section id="home" class="hero-section">
+        <div class="hero-logo">
+            <img src="logo.png" alt="Choco Logo">
+        </div>
+        <div class="hero-text">
+            <h1>WELCOME TO CHOCO N' BISC</h1>
+            <p>
+                We sell mix candy packs and crunchy bear biscuits that are affordable and delicious.
+                We want our customers to feel happy and satisfied with every sweet bite.
+                <br><strong>Starting at RM 1.50!</strong>
+            </p>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="about-text">
+            <h2>About Us</h2>
+            <p>
+                Hi there! We are a small local business with a big love for snacking. 
+                We started this because we believe everyone deserves a sweet treat without breaking the bank.
+                <br><br>
+                Whether you are studying late at night or hanging out with friends, we have the perfect mix for you.
+            </p>
+        </div>
+
+        <div class="about-visuals">
+            <div class="product-card">
+                <img src="candy.png" alt="Candy">
+                <p>Mix Candy</p>
+            </div>
+            <div class="product-card">
+                <img src="bear.png" alt="Bear Biscuit">
+                <p>Bear Biscuits</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="chat-btn"><i class="fas fa-comment-dots"></i></div>
+
+</body>
+</html>
